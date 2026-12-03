@@ -1,0 +1,47 @@
+{
+  "name": "superws",
+  "version":  "1.1.0",
+  "description": "High-throughput, zero-dependency WebSocket client and server for Node.js. Built for mission-critical ingestion pipelines, broadcast engines, automated connection lifecycle, backpressure control, and zero-allocation stream parsing.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "shared.mjs",
+    "socket.mjs",
+    "server.mjs",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node tests/test.mjs"
+  },
+  "keywords": [
+    "websocket",
+    "ws",
+    "websocket-client",
+    "websocket-server",
+    "server",
+    "broadcast",
+    "socket",
+    "realtime",
+    "tls",
+    "wss"
+  ],
+  "author": "uwssociety",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uwssociety/ultraws.git"
+  },
+  "bugs": {
+    "url": "https://github.com/uwssociety/ultraws/issues"
+  },
+  "homepage": "https://github.com/uwssociety/ultraws#readme"
+}
